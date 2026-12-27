@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D HD Images Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- 3D Sunlight Sweeping Left to Right -->
+    <div class="sunlight-bg" aria-hidden="true">
+        <div class="sun-orb"></div>
+        <div class="sun-beam"></div>
+        <div class="sun-rays"></div>
+    </div>
+    <header class="header-3d">
+        <h1>HD Images Gallery</h1>
+        <p>Explore the beauty of the world in 3D</p>
+    </header>
+
+    <!-- 3D Category Buttons -->
+    <div class="filters">
+        <button type="button" class="filter-btn active" data-filter="all" onclick="filterImages('all')">All</button>
+        <button type="button" class="filter-btn" data-filter="nature" onclick="filterImages('nature')">Nature</button>
+        <button type="button" class="filter-btn" data-filter="animals" onclick="filterImages('animals')">Animals</button>
+        <button type="button" class="filter-btn" data-filter="birds" onclick="filterImages('birds')">Birds</button>
+        <button type="button" class="filter-btn" data-filter="city" onclick="filterImages('city')">City</button>
+    </div>
+
+    <!-- 3D HD Images Gallery -->
+    <div class="gallery">
+
+        <div class="image-box" data-category="nature">
+            <img src="Image/photo1.AVIF.avif" alt="Nature">
+            <span class="card-badge">Nature</span>
+        </div>
+
+        <div class="image-box" data-category="animals">
+            <img src="Image/photo2.AVIF.avif" alt="Animal">
+            <span class="card-badge">Animals</span>
+        </div>
+
+        <div class="image-box" data-category="city">
+            <img src="Image/photo3.AVIF.avif" alt="City">
+            <span class="card-badge">City</span>
+        </div>
+
+        <div class="image-box" data-category="nature">
+            <img src="Image/photo4.AVIF.avif" alt="Mountain">
+            <span class="card-badge">Nature</span>
+        </div>
+
+        <div class="image-box" data-category="animals">
+            <img src="Image/photo5.AVIF.avif" alt="Wildlife">
+            <span class="card-badge">Animals</span>
+        </div>
+
+        <div class="image-box" data-category="city">
+            <img src="Image/photo6.AVIF.avif" alt="Buildings">
+            <span class="card-badge">City</span>
+        </div>
+
+        <div class="image-box" data-category="nature">
+            <img src="Image/photo7.AVIF.avif" alt="Forest">
+            <span class="card-badge">Nature</span>
+        </div>
+
+        <div class="image-box" data-category="birds">
+            <img src="Image/photo8.AVIF.avif" alt="Bird">
+            <span class="card-badge">Birds</span>
+        </div>
+
+    </div>
+
+    <!-- 3D Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button type="button" class="close" onclick="closeLightbox()">×</button>
+        <button type="button" class="prev" onclick="changeImage(-1)">❮</button>
+        <div class="lightbox-stage">
+            <img id="lightboxImage" src="" alt="Preview">
+        </div>
+        <button type="button" class="next" onclick="changeImage(1)">❯</button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
