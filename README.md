@@ -2,14 +2,14 @@
 
 This repository contains the Image Gallery project completed during my **CodeAlpha Frontend Development Internship**.
 
-## Internship Details
+# Internship Details
 - **Organization:** CodeAlpha
 - **Domain:** Frontend Development
 - **Task:** Image Gallery
 - **GitHub:** https://github.com/ivarshith29-nani
 - **Live Demo:** https://ivarshith29-nani.github.io/CodeAlpha_ImageGallery/
 
-## Repository Structure
+# Repository Structure
 ```text
 CodeAlpha_ImageGallery/
 ├── images/
