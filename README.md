@@ -10,13 +10,14 @@ This repository contains the Image Gallery project completed during my **CodeAlp
 - **Live Demo:** https://ivarshith29-nani.github.io/CodeAlpha_ImageGallery/
 
 ## Repository Structure
-'''text
+```text
 CodeAlpha_ImageGallery/
 ├── images/
 ├── index.html
 ├── style.css
 ├── script.js
-└── README.md
+└── README.md 
+```
 ## Project Overview
 
 # Objectives
