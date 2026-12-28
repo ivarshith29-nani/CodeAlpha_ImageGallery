@@ -10,7 +10,7 @@ An interactive, 3D-styled **Image Gallery** web application developed as **Task 
 - **Task:** Task 2 – Image Gallery
 - **Release:** v1.0.0
 - **GitHub Profile:** https://github.com/ivarshith29-nani
-- **Repository:** https://github.com/ivarshith29-nani/CodeAlpha_ImageGallery
+- **Repository:** https://github.com/ivarshith29-nani/CodeAlpha_ImageGallery.git
 - **Live Demo:** https://ivarshith29-nani.github.io/CodeAlpha_ImageGallery/
 
 ---
