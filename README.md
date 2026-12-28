@@ -11,14 +11,12 @@ This repository contains the Image Gallery project completed during my **CodeAlp
 
 ## Repository Structure
 '''text
-
 CodeAlpha_ImageGallery/
 ├── images/
 ├── index.html
 ├── style.css
 ├── script.js
 └── README.md
-
 ## Project Overview
 
 # Objectives
