@@ -10,7 +10,7 @@ This repository contains the Image Gallery project completed during my **CodeAlp
 - **Live Demo:** https://ivarshith29-nani.github.io/CodeAlpha_ImageGallery/
 
 ## Repository Structure
-'''text
+```text
 CodeAlpha_ImageGallery/
 ├── images/
 ├── index.html
@@ -51,6 +51,7 @@ CodeAlpha_ImageGallery/
 #Author
 
 Inapakuthika Sai Sri Varshith
+
 GitHub: https://github.com/ivarshith29-nani
 
 Thank you for visiting this repository.
