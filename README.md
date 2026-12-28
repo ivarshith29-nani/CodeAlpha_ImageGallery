@@ -18,15 +18,15 @@ CodeAlpha_ImageGallery/
 ├── script.js
 └── README.md 
 ```
-## Project Overview
+# Project Overview
 
-# Objectives
+## Objectives
 
 * Design a responsive, visually engaging image gallery using HTML, CSS, and JavaScript
 * Showcase curated nature, animals, and birds photography
 * Add smooth motion, interactive 3D visuals, and dynamic lighting effects
   
-# Features
+## Features
 
 * Nature, animals, and birds image collection
 * Interactive 3D mode
@@ -34,13 +34,13 @@ CodeAlpha_ImageGallery/
 * 3D directional sunlight effects
 * Clean, responsive layout
   
-# Technologies Used
+## Technologies Used
 
 * HTML5
 * CSS3
 * JavaScript
 
-# Tools Used
+## Tools Used
 
 * VS Code
 * Git
